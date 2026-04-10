@@ -1,0 +1,95 @@
+.foodinput{
+    padding: 5px;
+    margin-right:12px;
+    width: 200px;
+    border: #1f2028 solid 3px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.calorieinput{
+    padding: 5px;
+    margin-right:12px;
+    width: 200px;
+    border: #1f2028 solid 3px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.header{
+    color: rgb(205, 23, 53);
+    background-color: white;
+    border: solid 7px black;
+    height: 40px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-top: 0;
+}
+
+.add{
+margin-right: 13px;
+padding: 2px 20px;
+background-color:rgb(241 170 181);
+}
+
+.reset{
+    margin-left: 1px;
+    padding: 2px 20px;
+    background-color:rgb(241 170 181);
+    }
+
+.list{
+    margin-top: 30px;
+    color: purple;
+    text-align: center;
+    font-weight: bold;
+}
+.delete{
+    margin-left: 10px;
+    background-color: pink;
+}
+
+/* Center everything */
+div {
+    text-align: center;
+  }
+  
+  /* Circle + text layout */
+  .circle-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+  }
+  
+  /* Make circle start from top */
+  svg {
+    transform: rotate(1deg);
+  }
+  
+  /* Remaining calories text */
+  .remaining-text {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  #root {
+    background-image: url("/public/food_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+  }
+
+  li{
+    font-weight: 700;
+  }
+  .rem{
+    color:black;
+    font-weight:bold;
+  }
+
+  body{
+    margin: 0;
+    padding: 0;
+  }
